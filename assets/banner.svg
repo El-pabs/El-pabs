@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 316" width="1200" height="316" role="img" aria-labelledby="title description">
+  <title id="title">Robin Gillard · Automation and systems</title>
+  <desc id="description">A sunset over an alpine lake, with pine trees and a small lit cabin on the shore.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#113653"/><stop offset=".29" stop-color="#286681"/>
+      <stop offset=".52" stop-color="#eaa781"/><stop offset=".68" stop-color="#ffce91"/>
+    </linearGradient>
+    <radialGradient id="glow"><stop stop-color="#ffdb8d"/><stop offset="1" stop-color="#ff9975" stop-opacity="0"/></radialGradient>
+    <linearGradient id="lake" x2="0" y2="1">
+      <stop stop-color="#68a2a3"/><stop offset=".22" stop-color="#35788c"/><stop offset="1" stop-color="#102c43"/>
+    </linearGradient>
+    <linearGradient id="veil">
+      <stop stop-color="#0a1a2c"/><stop offset=".25" stop-color="#0c2338" stop-opacity=".99"/>
+      <stop offset=".46" stop-color="#0d2942" stop-opacity=".95"/><stop offset=".63" stop-color="#0d2942" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sunpath" x2=".15" y2="1">
+      <stop stop-color="#ffe8a5"/><stop offset="1" stop-color="#ffb57d" stop-opacity=".15"/>
+    </linearGradient>
+    <path id="pine" d="M0 0l-2 -31 -15 3 8 -11 -12 3 12 -16 -8 2 11 -15 -7 2 9 -15 -5 1 7 -14 -3 1 5 -19 5 19 -3 -1 7 14 -5 -1 10 16 -7 -3 11 15 -7 -2 10 16 -12 -3 9 11 -16 -3 0 31Z"/>
+    <g id="grove">
+      <use xlink:href="#pine" transform="translate(0 0) scale(.5 .7)"/>
+      <use xlink:href="#pine" transform="translate(14 0) scale(.55 .5)"/>
+      <use xlink:href="#pine" transform="translate(27 0) scale(.66 .86)"/>
+      <use xlink:href="#pine" transform="translate(45 0) scale(.38 .59)"/>
+      <use xlink:href="#pine" transform="translate(54 0) scale(.52 .72)"/>
+      <use xlink:href="#pine" transform="translate(71 0) scale(.65 1)"/>
+      <use xlink:href="#pine" transform="translate(88 0) scale(.6 .68)"/>
+    </g>
+    <clipPath id="frame"><rect width="1200" height="316" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="316" fill="url(#sky)"/>
+    <ellipse cx="929" cy="142" rx="209" ry="172" fill="url(#glow)"/>
+    <circle cx="929" cy="142" r="44" fill="#ffecaa"/>
+    <path d="M756 112h102l-31 -5h-21l-10 -3zm195 -27h119l-36 -6h-20l-7 2h-31zm-85 41h-49l-14 3h83zm124 4h-63l24 3h95z" fill="#fff1cd" opacity=".37"/>
+    <g stroke="#16384a" fill="none" stroke-width="2.3" stroke-linecap="round">
+      <path d="M846 65q7 -2 12 4 2 -7 10 -9m-45 19q5 0 8 4 2 -5 7 -6m39 -31q5 0 8 4 2 -6 8 -7"/>
+    </g>
+    <path fill="#916f72" d="M569 196L784 111l61 43 23 -7 29 18 19 -10 28 11 60 -34 150 66z"/>
+    <path fill="#4a687d" d="M585 190l90 -67 20 2 50 -53 19 18 14 2 31 34 8 -1 72 56 34 14 36 -20 11 -14 15 1 58 -49 39 15 114 -81 14 171H582z"/>
+    <path fill="#ffd7b1" d="M698 127l47 -55 19 18 14 2 31 34 -30 -21 7 16 -26 -20 -10 -4 -5 -10 -7 15 -5 -9zm287 35 58 -49 17 7 -18 -1 -26 26 6 -13z"/>
+    <path fill="#284c66" d="M605 173l82 -58 17 6 41 -49 -18 50 21 -10 -26 40 77 17 48 30H610zm336 28 62 -31 40 -57 -10 54 45 -53 13 3 63 -79 46 2v173z"/>
+    <path fill="#1e4157" d="M540 104l82 -51 66 66 37 10 52 38 38 6 54 28 40 8H550zm407 104 48 -22 45 -11 37 -31 35 -10 88 -62v145z"/>
+    <path fill="#15384a" d="M594 135l53 -7 31 20 44 14 13 14 54 13 44 17 57 8H586zm306 80 114 -18 46 -20 52 -4 88 -46v93z"/>
+    <rect y="211" width="1200" height="105" fill="url(#lake)"/>
+    <path fill="#26465c" opacity=".5" d="M631 211h221l-73 16 -40 10 -65 49H604zm340 0h229v82l-77 -33 -103 -30z"/>
+    <path stroke="url(#sunpath)" stroke-linecap="round" fill="none" stroke-width="3" d="M891 213h72m-54 4h40m-62 5h32m8 0h49m-76 6h55m-41 6h25m-56 4h30m18 1h33m-57 6h52m-77 7h44m9 2h22m-44 7h30m-68 5h37m10 5h16m-40 5h49m-84 12h42m8 6h28"/>
+    <path stroke="#bce2d2" fill="none" stroke-linecap="round" stroke-width="1.6" opacity=".44" d="M755 222h53m3 0h20m-32 16h60m-74 17h45m-117 10h45m68 11h34m149 -53h81m-110 8h32m-6 21h82m-98 8h57m-58 24h21m-171 -70h28m-71 77h38"/>
+    <g fill="#123548">
+      <use xlink:href="#grove" transform="translate(655 220) scale(.75 .8)"/>
+      <use xlink:href="#grove" transform="translate(710 222) scale(.54 .57)"/>
+      <use xlink:href="#grove" transform="translate(758 221) scale(.4 .38)"/>
+      <use xlink:href="#grove" transform="translate(1012 222) scale(.52 .35)"/>
+      <use xlink:href="#grove" transform="translate(1068 225) scale(.65 .75)"/>
+    </g>
+    <path fill="#0b293b" d="M550 135l83 17 82 44 39 8 56 8 -91 5 25 7 -110 5 -60 34zm424 83 54 -11 91 -7 81 -39v73l-118 -9z"/>
+    <g transform="translate(1030 192)">
+      <path fill="#623f3e" d="M0 17V4l11 -10 12 11v12z"/>
+      <path fill="#142437" d="M22 17V4H53V17zM-5 5l15 -15h31L57 5H20L10 -5 0 5zm39 -13v-8h5v9Z"/>
+      <path fill="#ffcd75" d="M5 6h4v6H5zm6 0h4v6h-4zm17 1h6v5h-6zm10 0h6v5h-6z"/>
+    </g>
+    <path fill="#091e30" d="M1200 187l-30 20 -67 10 -33 15 -55 8 88 8 41 17 56 7zM560 203l88 20 55 18 52 10 -66 8 -106 -3z"/>
+    <g fill="#0a2234">
+      <use xlink:href="#grove" transform="translate(1090 237) scale(1.05 1.25)"/>
+      <use xlink:href="#grove" transform="translate(608 248) scale(1.35 1.43)"/>
+    </g>
+    <path fill="#071928" d="M0 235l576 -18 104 27 51 24 56 22 104 26H0zm976 81 53 -15 31 -21 84 -22 56 -36v94z"/>
+    <g fill="#071928">
+      <use xlink:href="#grove" transform="translate(1087 310) scale(1.65 2.26)"/>
+      <use xlink:href="#pine" transform="translate(1187 292) scale(1.65 2.5)"/>
+      <use xlink:href="#grove" transform="translate(636 304) scale(1.4 1.61)"/>
+      <use xlink:href="#pine" transform="translate(745 292) scale(.7 .87)"/>
+    </g>
+    <rect width="1200" height="316" fill="url(#veil)"/>
+    <g fill="#b9e3ec" opacity=".72">
+      <circle cx="556" cy="61" r="2"/><circle cx="625" cy="34" r="1.5"/><circle cx="765" cy="44" r="1.6"/>
+      <circle cx="696" cy="65" r="1.4"/><circle cx="1054" cy="47" r="1.6"/><circle cx="954" cy="29" r="1.2"/>
+    </g>
+    <g font-family="Segoe UI, Arial, sans-serif">
+      <path d="M66 68l12 10 -12 10m18 0h14" fill="none" stroke="#75dfcf" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+      <text x="115" y="86" fill="#85e0d1" font-size="23" letter-spacing="4" font-weight="600">EL-PABS</text>
+      <text x="59" y="183" fill="#f3f8fa" font-size="86" font-weight="700" letter-spacing="-3">Robin Gillard</text>
+      <text x="65" y="243" fill="#c6dce7" font-size="35" font-weight="400">Automation &amp; systems</text>
+    </g>
+  </g>
+</svg>

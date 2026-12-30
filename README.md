@@ -1,61 +1,56 @@
-<div align="center">
-<img width="100%" height = "250px" src="https://img.freepik.com/photos-gratuite/peinture-lac-montagne-montagne-arriere-plan_188544-9126.jpg" alt="cover" />
-</div>
+<img src="https://raw.githubusercontent.com/El-pabs/El-pabs/main/assets/banner.svg" width="100%" alt="Robin Gillard · Automation &amp; systems">
 
-<h1> Hello Fellow < Developers/ >! <img src = "https://raw.githubusercontent.com/rahulbanerjee26/githubProfileReadmeGenerator/main/gifs/wave.gif" width = 50px height='50px'> </h1>
-<p align='center'>
-
-![](https://komarev.com/ghpvc/?username=El-pabs&style=flat-square)
-
+<p align="center">
+  <a href="https://github.com/El-pabs/El-pabs/blob/main/README.fr.md">Lire en français</a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/El-pabs?tab=repositories">All repositories</a>
+  &nbsp; · &nbsp;
+  <a href="#get-in-touch">Get in touch</a>
 </p>
-<div size='20px'> Hi! My name is Robin I'm a 21 years old IT student. Thank You for taking the time to view my GitHub Profile :smile: 
-</div>
 
-<h2> About Me <img src = "https://raw.githubusercontent.com/rahulbanerjee26/githubProfileReadmeGenerator/main/gifs/eatSleepCodeRepeat.gif" width = 100px height='100px'></h2>
+I’m Robin, an IT student interested in **systems and networking**. I build Python tools for Windows and automate Linux server setup with Bash.
 
-<img width="55%" align="right" alt="Github" src="https://raw.githubusercontent.com/rahulbanerjee26/githubProfileReadmeGenerator/47a1a7b035154ce002fffc42e803b6ca8acbc4f3/gifs/git-header.svg" />
+I like being able to step in when an automated task makes the wrong call. That’s why my file organizer has an undo button and my Git tool lets you preview a run before pushing.
 
+## Selected projects
 
-- 🔭 I’m currently working on Github projects, and a lot of things
+<table>
+  <tr>
+    <td align="center" width="72"><a href="https://github.com/El-pabs/Automatic-File-Organizer"><img src="https://raw.githubusercontent.com/El-pabs/El-pabs/main/assets/files.svg" width="46" alt="Automatic File Organizer"></a></td>
+    <td>
+      <a href="https://github.com/El-pabs/Automatic-File-Organizer"><strong>Automatic File Organizer</strong></a><br>
+      Sorts new downloads, asks before moving ambiguous files and lets you undo a move from the dashboard.<br>
+      <sub>Python · Tkinter · SQLite</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="72"><a href="https://github.com/El-pabs/Automatic-git-commit-and-push"><img src="https://raw.githubusercontent.com/El-pabs/El-pabs/main/assets/git.svg" width="46" alt="Automatic Git Commit &amp; Push"></a></td>
+    <td>
+      <a href="https://github.com/El-pabs/Automatic-git-commit-and-push"><strong>Automatic Git Commit &amp; Push</strong></a><br>
+      Commits and pushes changes on a schedule, retries after outages and pauses if the branches diverge.<br>
+      <sub>Python · Git · Windows</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="72"><a href="https://github.com/El-pabs/Notion-Change-Discord-Notifier"><img src="https://raw.githubusercontent.com/El-pabs/El-pabs/main/assets/notion.svg" width="46" alt="Notion to Discord"></a></td>
+    <td>
+      <a href="https://github.com/El-pabs/Notion-Change-Discord-Notifier"><strong>Notion to Discord</strong></a><br>
+      Tracks changes in a Notion database and posts a summary of additions and removals to Discord.<br>
+      <sub>JavaScript · Node.js · GitHub Actions</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="72"><a href="https://github.com/El-pabs/Linux_Server_Project"><img src="https://raw.githubusercontent.com/El-pabs/El-pabs/main/assets/server.svg" width="46" alt="Linux Server Automation"></a></td>
+    <td>
+      <a href="https://github.com/El-pabs/Linux_Server_Project"><strong>Linux Server Automation</strong></a><br>
+      Sets up DNS, web hosting, file sharing, backups and monitoring on AWS through a single interactive script.<br>
+      <sub>Bash · Amazon Linux · Docker</sub>
+    </td>
+  </tr>
+</table>
 
-- 🌱 I’m currently learning IT, javascript, SQL, html, css and python 
+## Get in touch
 
-- 👯 I’m looking to collaborate on Anything, i'd love to help you if i'm able to 
+Have a Python project in mind, a Linux question, or an edge case my tools missed? Reach me on Discord or open an issue in the relevant repository.
 
-- 💬 Talk to me about Python, JavaScript, and every thing about IT. I love to learn thing's don't hesitate to dm me on my discord :) -> el_pablo__
-
-<h2> Skills <img src = "https://raw.githubusercontent.com/rahulbanerjee26/githubProfileReadmeGenerator/main/gifs/code.gif" width = 32px height=32px> </h2>
-<a href= https://github.com/El-pabs?tab=repositories&q=&type=&language=python&sort= > <img width ='32px' height='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/python.svg'> </a>
-<a href= https://github.com/El-pabs?tab=repositories&q=&type=&language=javascript&sort= > <img width ='32px' height='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/javascript.svg'> </a>
-<a href= https://github.com/El-pabs?tab=repositories&q=&type=&language=html&sort= > <img width ='32px' height='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/html.svg'> </a>
-<a href= https://github.com/El-pabs?tab=repositories&q=&type=&language=css&sort= > <img width ='32px' height='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/css.svg'> </a>
-<a href= https://github.com/El-pabs?tab=repositories&q=&type=&language=arduino&sort= > <img width ='32px' height='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/arduino.svg'> </a>
-<a href= https://github.com/El-pabs?tab=repositories&q=&type=&language=discord&sort= > <img width ='32px' height='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/discord.svg'> </a>
-
-
-<h2> Connect with me <img src='https://raw.githubusercontent.com/rahulbanerjee26/githubProfileReadmeGenerator/main/gifs/handShake.gif' width="50px" height=50px> </h2>
-<a href = 'https://www.twitter.com/legarsnule'> <img width = '32px' align= 'center' src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/twitter.svg"/></a> 
-<a href = 'https://www.github.com/El-pabs'> <img width = '32px' align= 'center' src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/github.svg"/></a> 
-
-
-<h2> Stuff I worked on last week  <img src = "https://raw.githubusercontent.com/rahulbanerjee26/githubProfileReadmeGenerator/main/gifs/needABreak.gif" width = 50px height= 50px> </h2>
-<a href="https://github.com/anuraghazra/github-readme-stats">
-<img align="center" src="https://github-readme-stats.vercel.app/api/wakatime?username=@@El_pabs&compact=True"/>
-</a>
-<br>
-
-
-<h2> My GitHub Stats <img src='https://raw.githubusercontent.com/rahulbanerjee26/githubProfileReadmeGenerator/main/gifs/github.gif' width='32px' height=32px> </h2>
-
-<a href="https://github.com/anuraghazra/github-readme-stats">
-<img align="left" src="https://github-readme-stats.vercel.app/api?username=El-pabs&count_private=true&show_icons=true&theme=dark&hide=stars,prs,issues&count_private=true&include_all_commits=true&rank_icon=github" />
-</a>
-<img src="https://github.com/El-pabs/github-stats-terminal/blob/master/github_stats.svg"
-<a href="https://github.com/anuraghazra/convoychat">
-<img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=El-pabs&theme=default&layout=compact" />
-</a>
-
-
-<h2> Some Programming Humor for you <img align ='center' src='https://raw.githubusercontent.com/rahulbanerjee26/githubProfileReadmeGenerator/main/gifs/winkFace.gif' width = '32px' height= '32px'></h2>
-
-![Jokes Card](https://readme-jokes.vercel.app/api?theme=default)
+**Discord** `el_pablo__` &nbsp; · &nbsp; [X](https://x.com/legarsnule)
