@@ -53,4 +53,4 @@ Quand j’automatise une tâche, je veux pouvoir reprendre la main. C’est pour
 
 Une idée de projet en Python, une question sur Linux ou un cas de figure que mes outils ne gèrent pas encore ? Écris-moi sur Discord ou ouvre une issue dans le dépôt concerné.
 
-**Discord** `el_pablo__` &nbsp; · &nbsp; [X](https://x.com/legarsnule)
+**Discord** `el_pablo__` &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/robin-gillard-0965a634b/)
