@@ -53,4 +53,4 @@ I like being able to step in when an automated task makes the wrong call. That�
 
 Have a Python project in mind, a Linux question, or an edge case my tools missed? Reach me on Discord or open an issue in the relevant repository.
 
-**Discord** `el_pablo__` &nbsp; · &nbsp; [X](https://x.com/legarsnule)
+**Discord** `el_pablo__` &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/robin-gillard-0965a634b/)
